@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "314131905966",
+    "project_id": "ma-tinsaha",
+    "storage_bucket": "ma-tinsaha.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:314131905966:android:2f7c18c3d5e15e101d1c3f",
+        "android_client_info": {
+          "package_name": "com.matinsaha.ma_tinsaha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjjxUu6ezMgetUNcRSVKEF9KOnQPSIjMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
